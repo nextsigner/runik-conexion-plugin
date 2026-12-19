@@ -1,0 +1,6 @@
+{
+    "nombre": "runik-conexion-plugin",
+    "version": "1.0.0",
+    "modulo": "runik.Conexion",
+    "descripcion": "Conexión de datos por cable USB OTG, Bluetooth y Bluetooth de bajo consumo (BLE)"
+}
