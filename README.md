@@ -139,3 +139,9 @@ g++ -std=c++17 pruebas/chips_prueba.cpp -o /tmp/prueba && /tmp/prueba
 
 La parte de Android de BLE está en Runik (`android/src/org/unikode/runik/Ble.java`), porque un plugin no puede
 traer clases Java.
+
+## Runik Linux
+
+También está compilado para Runik Linux (Alpine 3.24, `linux-x86_64`). Usa los puertos USB-serie del sistema (`/dev/ttyUSB0`, `/dev/ttyACM0`) y las impresoras USB. **No tiene Bluetooth ni BLE.** El usuario tiene que estar en el grupo `dialout`.
+
+Se compila dentro de Alpine 3.24 con `sh compilar_linux.sh`. No sirve para Ubuntu ni otras distribuciones con glibc.
